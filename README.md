@@ -22,3 +22,8 @@ interested in AI-powered applications and full-stack development.
 ## GitHub
 
 [Visit my GitHub profile](https://github.com/akhil-jaiswal)
+
+## Collaboration
+
+Open to hackathons, collaborative projects and
+software development internship opportunities.
